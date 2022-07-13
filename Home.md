@@ -40,3 +40,5 @@
 
 ![image](https://user-images.githubusercontent.com/4043298/178672993-3c7339bd-0425-4700-8496-79b463e6a131.png)
 
+### プルする方法
+
