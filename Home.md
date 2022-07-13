@@ -38,6 +38,5 @@
 
 ### その他の人は、develop ブランチから プルして各自 最新の状態を保つ
 
-![image](https://user-images.githubusercontent.com/4043298/178671488-ba6f1058-f0e6-490c-894f-373c33ab9103.png)
-
+![image](https://user-images.githubusercontent.com/4043298/178672993-3c7339bd-0425-4700-8496-79b463e6a131.png)
 
