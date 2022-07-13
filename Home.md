@@ -36,7 +36,7 @@
 
 ![image](https://user-images.githubusercontent.com/4043298/178670447-146f617f-b518-4bd2-a0a9-a3180d774c6b.png)
 
-その他の人は、develop ブランチから プルして各自 最新の状態を保つ
+### その他の人は、develop ブランチから プルして各自 最新の状態を保つ
 
 ![image](https://user-images.githubusercontent.com/4043298/178671488-ba6f1058-f0e6-490c-894f-373c33ab9103.png)
 
