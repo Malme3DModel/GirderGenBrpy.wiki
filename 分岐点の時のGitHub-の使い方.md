@@ -3,15 +3,16 @@ GitHub の使い方ですが
 分岐点の時
 
 GitHub で issue を作成し（↓こんな風に）
+
 https://github.com/Malme3DModel/GirderGenBrpy/issues/13
 
-新たに hirano_#13 のようなブランチを切って作業すると
+新たに **hirano_#13** のようなブランチを切って作業すると
 
 ボツになった時などの管理がしやすいですよ
 
 他のプロジェクトのブランチは、こんなんになってる
 
-..もう何かあったらすぐブランチw
+もう..何かあったらすぐブランチw
 
 Welcom to チーム開発！！
 
