@@ -26,7 +26,7 @@
 
 ![image](https://user-images.githubusercontent.com/4043298/178669978-81542258-3e4c-4fb7-a29f-17be612f1105.png)
 
-↓
+いろいろボタンを押していって ここまで↓
 
 ![image](https://user-images.githubusercontent.com/4043298/178670447-146f617f-b518-4bd2-a0a9-a3180d774c6b.png)
 
