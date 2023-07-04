@@ -13,7 +13,7 @@
 - develop
 - 自分の名前のブランチを含め, 開発者毎のブランチ
 
-![image](https://user-images.githubusercontent.com/4043298/178668877-b10171c3-d55a-4b0c-bf96-8c3c91f47738.png)
+![image](https://github.com/Malme3DModel/GirderGenBrpy/assets/4043298/4275b4c7-992c-4931-914e-7dc9ca75b7fb)
 
 ## develop ブランチは、みんなの調整役
 
